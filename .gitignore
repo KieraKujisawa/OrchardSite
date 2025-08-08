@@ -1,0 +1,11 @@
+# skip binaries
+bin
+obj
+
+# skip site-data
+App_Data
+Localization
+is-cache
+
+# skip logs
+logs
